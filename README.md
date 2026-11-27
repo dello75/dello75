@@ -1,42 +1,22 @@
-<h1>Hi, I'm Cordell! <br/><a href="https://github.com/dello75/dello75">Aspiring IAM Specialist</a>, <a href="www.linkedin.com/in/cordell-carrington-b327b6259">IT Helpdesk Support</a>
+# Hi, I'm Cordell 👋
 
-<h2>👨‍💻 IT Support Projects:</h2>
+**IT Support Analyst | CompTIA Security+ | Building toward Identity & Access Management (IAM)**
 
-- <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
-  - [Active Directory Home Lab](https://github.com/joshmadakor1/Algorithms-Practice)
- 
-<h2>📺 Certifications</h2>
+I like the place where systems meet people: who should have access to what, and why. I'm documenting my hands-on identity and access labs here.
 
-- [Security+](https://www.youtube.com/watch?v=a83ASGn_V_s)
-  
-<h2>📺 Popular YouTube Videos</h2>
+## 🔐 IAM Projects
 
-- [Tutorial For Active Directory](https://www.youtube.com/watch?v=a83ASGn_V_s)
+- **[Duplicate Account Cleanup (PowerShell)](https://github.com/dello75/iam-duplicate-lab)**: finds duplicate identities by email, picks the primary account by priority rules, and produces an audit-ready cleanup report (simulation mode).
+- **Okta User Provisioning (PowerShell)**: creates users through the Okta API with parameters, an audit log, and bulk onboarding from a CSV. *(link coming soon)*
 
+## 🛠️ Tools & Skills
 
-<h2> 🤳 Connect with me:</h2>
+PowerShell · Okta · Entra ID · Active Directory / LDAP · SSO · MFA · OAuth / SAML · Linux · Docker
 
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+## 📜 Certifications
 
-[twitter]: https://twitter.com
-[youtube]: https://www.youtube.com
-[instagram]: https://www.instagram.com
-[linkedin]: www.linkedin.com/in/cordell-carrington-b327b6259
+- CompTIA Security+ (October 2026)
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🤝 Connect
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cordell%20Carrington-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cordell-carrington-b327b6259)
