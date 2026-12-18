@@ -15,6 +15,7 @@ Okta · Microsoft Entra ID · PowerShell · Microsoft Graph · SAML SSO · MFA �
 
 ## 📜 Certifications
 
+- Okta Certified Professional  (December 2026)
 - CompTIA Security+ (October 2026)
 
 ## 🤝 Connect
